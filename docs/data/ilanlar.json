@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "id": "485563ac5c419b13",
+   "source": "ilangov",
+   "kurum": "İSTANBUL SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ",
+   "baslik": "İSTANBUL SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ (İSKİ) Müfettiş Yardımcısı Alım İlanı",
+   "url": "https://www.ilan.gov.tr/ilan/2308661/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimcisi-alim-ilani",
+   "first_seen": "2026-12-02T17:05:51+03:00"
+  },
+  {
    "id": "b18c9c5df0e83265",
    "source": "ilangov",
    "kurum": "SANAYİ VE TEKNOLOJİ BAKANLIĞI",
@@ -201,7 +209,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "checked": "2026-12-02T14:13:09+03:00"
+   "checked": "2026-12-02T17:04:33+03:00"
   },
   {
    "id": "yerel",
@@ -210,16 +218,16 @@
    "ok": false,
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyo",
-   "checked": "2026-12-02T14:13:11+03:00"
+   "checked": "2026-12-02T17:04:36+03:00"
   },
   {
    "id": "ilangov",
    "name": "ilan.gov.tr",
    "url": "https://www.ilan.gov.tr/",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": "",
-   "checked": "2026-12-02T14:13:57+03:00"
+   "checked": "2026-12-02T17:05:22+03:00"
   },
   {
    "id": "kariyerkapisi",
@@ -228,7 +236,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-02T14:14:04+03:00"
+   "checked": "2026-12-02T17:05:30+03:00"
   },
   {
    "id": "iskur_memur",
@@ -237,7 +245,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-02T14:14:11+03:00"
+   "checked": "2026-12-02T17:05:36+03:00"
   },
   {
    "id": "iskur_isci",
@@ -246,7 +254,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-02T14:14:17+03:00"
+   "checked": "2026-12-02T17:05:41+03:00"
   },
   {
    "id": "resmigazete",
@@ -255,8 +263,8 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-02T14:14:25+03:00"
+   "checked": "2026-12-02T17:05:49+03:00"
   }
  ],
- "updated": "2026-12-02T14:14:27+03:00"
+ "updated": "2026-12-02T17:05:51+03:00"
 }
