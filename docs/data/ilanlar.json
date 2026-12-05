@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "id": "6b19e4427a5b098b",
+   "source": "resmigazete",
+   "kurum": "–– Osmaniye Korkut Ata Üniversitesi",
+   "baslik": "–– Osmaniye Korkut Ata Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261206-2.htm",
+   "first_seen": "2026-12-06T01:15:42+03:00"
+  },
+  {
    "id": "7efc158399696a72",
    "source": "resmigazete",
    "kurum": "–– Demiroğlu Bilim Üniversitesi",
@@ -225,7 +233,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "checked": "2026-12-05T17:07:37+03:00"
+   "checked": "2026-12-06T01:14:29+03:00"
   },
   {
    "id": "yerel",
@@ -234,7 +242,7 @@
    "ok": false,
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyo",
-   "checked": "2026-12-05T17:07:39+03:00"
+   "checked": "2026-12-06T01:14:31+03:00"
   },
   {
    "id": "ilangov",
@@ -243,7 +251,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "checked": "2026-12-05T17:08:24+03:00"
+   "checked": "2026-12-06T01:15:17+03:00"
   },
   {
    "id": "kariyerkapisi",
@@ -252,7 +260,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-05T17:08:30+03:00"
+   "checked": "2026-12-06T01:15:23+03:00"
   },
   {
    "id": "iskur_memur",
@@ -261,7 +269,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-05T17:08:39+03:00"
+   "checked": "2026-12-06T01:15:28+03:00"
   },
   {
    "id": "iskur_isci",
@@ -270,17 +278,17 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-05T17:08:44+03:00"
+   "checked": "2026-12-06T01:15:34+03:00"
   },
   {
    "id": "resmigazete",
    "name": "Resmî Gazete",
-   "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-05",
+   "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-06",
    "ok": true,
-   "count": 0,
-   "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-05T17:08:51+03:00"
+   "count": 1,
+   "error": "",
+   "checked": "2026-12-06T01:15:40+03:00"
   }
  ],
- "updated": "2026-12-05T17:08:55+03:00"
+ "updated": "2026-12-06T01:15:42+03:00"
 }
