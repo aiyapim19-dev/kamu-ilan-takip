@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "id": "49671af5447b5237",
+   "source": "ilangov",
+   "kurum": "MUCUR BELEDİYE BAŞKANLIĞI",
+   "baslik": "MUCUR BELEDİYE BAŞKANLIĞI İlk Defa Atanmak Üzere Memur Alım İlanı",
+   "url": "https://www.ilan.gov.tr/ilan/2315317/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ilk-defa-atanmak-uzere-memur-alim-ilani",
+   "first_seen": "2026-12-08T19:29:32+03:00"
+  },
+  {
    "id": "626cd355f13180b3",
    "source": "resmigazete",
    "kurum": "–– Eskişehir Osmangazi Üniversitesi",
@@ -241,7 +249,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "checked": "2026-12-08T07:09:50+03:00"
+   "checked": "2026-12-08T19:28:13+03:00"
   },
   {
    "id": "yerel",
@@ -250,16 +258,16 @@
    "ok": false,
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyo",
-   "checked": "2026-12-08T07:09:52+03:00"
+   "checked": "2026-12-08T19:28:16+03:00"
   },
   {
    "id": "ilangov",
    "name": "ilan.gov.tr",
    "url": "https://www.ilan.gov.tr/",
    "ok": true,
-   "count": 0,
-   "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-08T07:10:38+03:00"
+   "count": 1,
+   "error": "",
+   "checked": "2026-12-08T19:29:02+03:00"
   },
   {
    "id": "kariyerkapisi",
@@ -268,7 +276,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-08T07:10:44+03:00"
+   "checked": "2026-12-08T19:29:08+03:00"
   },
   {
    "id": "iskur_memur",
@@ -277,16 +285,16 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-08T07:10:51+03:00"
+   "checked": "2026-12-08T19:29:16+03:00"
   },
   {
    "id": "iskur_isci",
    "name": "İŞKUR – Kamu İşçi",
    "url": "https://www.iskur.gov.tr/",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-08T07:10:56+03:00"
+   "error": "Ana sayfada ilgili bağlantı bulunamadı",
+   "checked": "2026-12-08T19:29:22+03:00"
   },
   {
    "id": "resmigazete",
@@ -295,8 +303,8 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "checked": "2026-12-08T07:11:04+03:00"
+   "checked": "2026-12-08T19:29:25+03:00"
   }
  ],
- "updated": "2026-12-08T07:11:06+03:00"
+ "updated": "2026-12-08T19:29:32+03:00"
 }
