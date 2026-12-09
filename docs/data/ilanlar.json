@@ -249,7 +249,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "checked": "2026-12-08T19:28:13+03:00"
+   "checked": "2026-12-09T05:25:05+03:00"
   },
   {
    "id": "yerel",
@@ -258,7 +258,7 @@
    "ok": false,
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyo",
-   "checked": "2026-12-08T19:28:16+03:00"
+   "checked": "2026-12-09T05:25:07+03:00"
   },
   {
    "id": "ilangov",
@@ -267,7 +267,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "checked": "2026-12-08T19:29:02+03:00"
+   "checked": "2026-12-09T05:25:53+03:00"
   },
   {
    "id": "kariyerkapisi",
@@ -276,7 +276,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-08T19:29:08+03:00"
+   "checked": "2026-12-09T05:26:00+03:00"
   },
   {
    "id": "iskur_memur",
@@ -285,7 +285,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-08T19:29:16+03:00"
+   "checked": "2026-12-09T05:26:11+03:00"
   },
   {
    "id": "iskur_isci",
@@ -294,17 +294,17 @@
    "ok": false,
    "count": 0,
    "error": "Ana sayfada ilgili bağlantı bulunamadı",
-   "checked": "2026-12-08T19:29:22+03:00"
+   "checked": "2026-12-09T05:26:18+03:00"
   },
   {
    "id": "resmigazete",
    "name": "Resmî Gazete",
-   "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-08",
+   "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-09",
    "ok": true,
-   "count": 1,
-   "error": "",
-   "checked": "2026-12-08T19:29:25+03:00"
+   "count": 0,
+   "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
+   "checked": "2026-12-09T05:26:21+03:00"
   }
  ],
- "updated": "2026-12-08T19:29:32+03:00"
+ "updated": "2026-12-09T05:26:23+03:00"
 }
