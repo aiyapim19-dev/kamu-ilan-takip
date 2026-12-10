@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "id": "ee5aea3c18e17c4c",
+   "source": "resmigazete",
+   "kurum": "",
+   "baslik": "–– Tarım Sigortaları Havuzu Tarafından 2026 Yılında Kapsama Alınacak Riskler, Ürünler ve Bölgeler ile Prim Desteği Oranlarına İlişkin Kararda Değişiklik Yapılmasına Dair Karar (Karar Sayısı: 12108)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-4.pdf",
+   "first_seen": "2026-12-10T09:43:31+03:00"
+  },
+  {
+   "id": "9ccbf5ab911165b0",
+   "source": "resmigazete",
+   "kurum": "",
+   "baslik": "–– Tarım Sigortaları Havuzu Tarafından 2027 Yılında Kapsama Alınacak Riskler, Ürünler ve Bölgeler ile Prim Desteği Oranlarına İlişkin Karar (Karar Sayısı: 12109)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-5.pdf",
+   "first_seen": "2026-12-10T09:43:31+03:00"
+  },
+  {
    "id": "d17575d22f53dd60",
    "source": "ilangov",
    "kurum": "T.C. DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
@@ -257,7 +273,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "checked": "2026-12-09T19:17:12+03:00"
+   "checked": "2026-12-10T09:42:16+03:00"
   },
   {
    "id": "yerel",
@@ -266,7 +282,7 @@
    "ok": false,
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyo",
-   "checked": "2026-12-09T19:17:14+03:00"
+   "checked": "2026-12-10T09:42:18+03:00"
   },
   {
    "id": "ilangov",
@@ -275,7 +291,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "checked": "2026-12-09T19:18:00+03:00"
+   "checked": "2026-12-10T09:43:03+03:00"
   },
   {
    "id": "kariyerkapisi",
@@ -284,7 +300,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-09T19:18:11+03:00"
+   "checked": "2026-12-10T09:43:09+03:00"
   },
   {
    "id": "iskur_memur",
@@ -293,7 +309,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-09T19:18:18+03:00"
+   "checked": "2026-12-10T09:43:16+03:00"
   },
   {
    "id": "iskur_isci",
@@ -302,17 +318,17 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-09T19:18:26+03:00"
+   "checked": "2026-12-10T09:43:22+03:00"
   },
   {
    "id": "resmigazete",
    "name": "Resmî Gazete",
-   "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-09",
+   "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-10",
    "ok": true,
-   "count": 0,
-   "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-09T19:18:35+03:00"
+   "count": 2,
+   "error": "",
+   "checked": "2026-12-10T09:43:28+03:00"
   }
  ],
- "updated": "2026-12-09T19:18:37+03:00"
+ "updated": "2026-12-10T09:43:31+03:00"
 }
