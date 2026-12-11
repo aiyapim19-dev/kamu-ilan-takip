@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "id": "c76b0d175ec5e40d",
+   "source": "resmigazete",
+   "kurum": "",
+   "baslik": "–– Gemilerden Atık Alınması ve Atıkların Kontrolü Yönetmeliği Uyarınca Atık Alım Hizmetleri Kapsamında Uygulanacak Ücretler ve Esaslar Hakkında Tebliğ",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-12.htm",
+   "first_seen": "2026-12-11T17:35:37+03:00"
+  },
+  {
    "id": "ee5aea3c18e17c4c",
    "source": "resmigazete",
    "kurum": "",
@@ -273,7 +281,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "checked": "2026-12-10T09:42:16+03:00"
+   "checked": "2026-12-11T17:34:08+03:00"
   },
   {
    "id": "yerel",
@@ -282,16 +290,16 @@
    "ok": false,
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyo",
-   "checked": "2026-12-10T09:42:18+03:00"
+   "checked": "2026-12-11T17:34:11+03:00"
   },
   {
    "id": "ilangov",
    "name": "ilan.gov.tr",
    "url": "https://www.ilan.gov.tr/",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": "",
-   "checked": "2026-12-10T09:43:03+03:00"
+   "checked": "2026-12-11T17:34:57+03:00"
   },
   {
    "id": "kariyerkapisi",
@@ -300,7 +308,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-10T09:43:09+03:00"
+   "checked": "2026-12-11T17:35:05+03:00"
   },
   {
    "id": "iskur_memur",
@@ -309,7 +317,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-10T09:43:16+03:00"
+   "checked": "2026-12-11T17:35:16+03:00"
   },
   {
    "id": "iskur_isci",
@@ -318,17 +326,17 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-10T09:43:22+03:00"
+   "checked": "2026-12-11T17:35:24+03:00"
   },
   {
    "id": "resmigazete",
    "name": "Resmî Gazete",
-   "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-10",
+   "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-11",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": "",
-   "checked": "2026-12-10T09:43:28+03:00"
+   "checked": "2026-12-11T17:35:34+03:00"
   }
  ],
- "updated": "2026-12-10T09:43:31+03:00"
+ "updated": "2026-12-11T17:35:37+03:00"
 }
