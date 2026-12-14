@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "c848845100dee7f5",
+   "source": "resmigazete",
+   "kurum": "–– Abdullah Gül Üniversitesi",
+   "baslik": "–– Abdullah Gül Üniversitesi Lisans Eğitim Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-1.htm",
+   "first_seen": "2026-12-14T07:19:13+03:00"
+  },
+  {
+   "id": "71a5d0f360fe3016",
+   "source": "resmigazete",
+   "kurum": "–– İstanbul Sabahattin Zaim Üniversitesi",
+   "baslik": "–– İstanbul Sabahattin Zaim Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliği",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-2.htm",
+   "first_seen": "2026-12-14T07:19:13+03:00"
+  },
+  {
+   "id": "7ede42dedbbb5ccc",
+   "source": "resmigazete",
+   "kurum": "–– Nuh Naci Yazgan Üniversitesi",
+   "baslik": "–– Nuh Naci Yazgan Üniversitesi Diş Hekimliği Fakültesi Eğitim-Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-3.htm",
+   "first_seen": "2026-12-14T07:19:13+03:00"
+  },
+  {
    "id": "3b141e3db94c814c",
    "source": "resmigazete",
    "kurum": "–– İstanbul Medeniyet Üniversitesi",
@@ -297,7 +321,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "checked": "2026-12-13T15:50:34+03:00"
+   "checked": "2026-12-14T07:17:59+03:00"
   },
   {
    "id": "yerel",
@@ -306,7 +330,7 @@
    "ok": false,
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyo",
-   "checked": "2026-12-13T15:50:36+03:00"
+   "checked": "2026-12-14T07:18:00+03:00"
   },
   {
    "id": "ilangov",
@@ -315,7 +339,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "checked": "2026-12-13T15:51:21+03:00"
+   "checked": "2026-12-14T07:18:46+03:00"
   },
   {
    "id": "kariyerkapisi",
@@ -324,7 +348,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-13T15:51:27+03:00"
+   "checked": "2026-12-14T07:18:52+03:00"
   },
   {
    "id": "iskur_memur",
@@ -333,7 +357,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-13T15:51:41+03:00"
+   "checked": "2026-12-14T07:18:57+03:00"
   },
   {
    "id": "iskur_isci",
@@ -342,17 +366,17 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-13T15:51:46+03:00"
+   "checked": "2026-12-14T07:19:03+03:00"
   },
   {
    "id": "resmigazete",
    "name": "Resmî Gazete",
-   "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-13",
+   "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-14",
    "ok": true,
-   "count": 1,
+   "count": 3,
    "error": "",
-   "checked": "2026-12-13T15:51:53+03:00"
+   "checked": "2026-12-14T07:19:10+03:00"
   }
  ],
- "updated": "2026-12-13T15:51:58+03:00"
+ "updated": "2026-12-14T07:19:13+03:00"
 }
