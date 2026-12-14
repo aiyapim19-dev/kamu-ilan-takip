@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "id": "599d51132f97ff2d",
+   "source": "ilangov",
+   "kurum": "ANKARA BİLKENT ŞEHİR HASTANESİ",
+   "baslik": "ANKARA BİLKENT ŞEHİR HASTANESİ 12 Kalem Tıbbi Cihaz/Demirbaş Alınacak",
+   "url": "https://www.ilan.gov.tr/ilan/2322595/ihale-duyurulari-mal-alim-ihaleleri-12-kalem-tibbi-cihaz-demirbas-alinacak",
+   "first_seen": "2026-12-15T01:13:44+03:00"
+  },
+  {
    "id": "c848845100dee7f5",
    "source": "resmigazete",
    "kurum": "–– Abdullah Gül Üniversitesi",
@@ -321,7 +329,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "checked": "2026-12-14T07:17:59+03:00"
+   "checked": "2026-12-15T01:12:20+03:00"
   },
   {
    "id": "yerel",
@@ -330,16 +338,16 @@
    "ok": false,
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyo",
-   "checked": "2026-12-14T07:18:00+03:00"
+   "checked": "2026-12-15T01:12:23+03:00"
   },
   {
    "id": "ilangov",
    "name": "ilan.gov.tr",
    "url": "https://www.ilan.gov.tr/",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": "",
-   "checked": "2026-12-14T07:18:46+03:00"
+   "checked": "2026-12-15T01:13:10+03:00"
   },
   {
    "id": "kariyerkapisi",
@@ -348,7 +356,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-14T07:18:52+03:00"
+   "checked": "2026-12-15T01:13:17+03:00"
   },
   {
    "id": "iskur_memur",
@@ -357,7 +365,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-14T07:18:57+03:00"
+   "checked": "2026-12-15T01:13:25+03:00"
   },
   {
    "id": "iskur_isci",
@@ -366,17 +374,17 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-14T07:19:03+03:00"
+   "checked": "2026-12-15T01:13:32+03:00"
   },
   {
    "id": "resmigazete",
    "name": "Resmî Gazete",
-   "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-14",
+   "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-15",
    "ok": true,
-   "count": 3,
-   "error": "",
-   "checked": "2026-12-14T07:19:10+03:00"
+   "count": 0,
+   "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
+   "checked": "2026-12-15T01:13:41+03:00"
   }
  ],
- "updated": "2026-12-14T07:19:13+03:00"
+ "updated": "2026-12-15T01:13:44+03:00"
 }
