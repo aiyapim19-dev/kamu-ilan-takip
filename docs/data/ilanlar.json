@@ -368,8 +368,8 @@
    "url": "https://kamuilan.sbb.gov.tr/",
    "ok": false,
    "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='kamuilan.sbb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='kamuilan.sbb.g",
-   "checked": "2026-12-18T10:56:51+03:00"
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
+   "checked": "2026-12-18T17:50:02+03:00"
   },
   {
    "id": "yerel",
@@ -378,7 +378,7 @@
    "ok": false,
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyo",
-   "checked": "2026-12-18T10:57:37+03:00"
+   "checked": "2026-12-18T17:50:04+03:00"
   },
   {
    "id": "ilangov",
@@ -387,7 +387,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "checked": "2026-12-18T10:58:22+03:00"
+   "checked": "2026-12-18T17:50:50+03:00"
   },
   {
    "id": "kariyerkapisi",
@@ -396,7 +396,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-18T10:58:30+03:00"
+   "checked": "2026-12-18T17:50:55+03:00"
   },
   {
    "id": "iskur_memur",
@@ -405,7 +405,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-18T10:58:36+03:00"
+   "checked": "2026-12-18T17:51:01+03:00"
   },
   {
    "id": "iskur_isci",
@@ -414,7 +414,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-18T10:58:44+03:00"
+   "checked": "2026-12-18T17:51:07+03:00"
   },
   {
    "id": "resmigazete",
@@ -423,8 +423,8 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "checked": "2026-12-18T10:58:52+03:00"
+   "checked": "2026-12-18T17:51:13+03:00"
   }
  ],
- "updated": "2026-12-18T10:58:54+03:00"
+ "updated": "2026-12-18T17:51:15+03:00"
 }
