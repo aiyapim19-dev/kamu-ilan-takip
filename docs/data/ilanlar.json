@@ -368,8 +368,8 @@
    "url": "https://kamuilan.sbb.gov.tr/",
    "ok": false,
    "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='kamuilan.sbb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='kamuilan.sbb.g",
-   "checked": "2026-12-18T22:37:26+03:00"
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
+   "checked": "2026-12-19T02:28:35+03:00"
   },
   {
    "id": "yerel",
@@ -378,7 +378,7 @@
    "ok": false,
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyo",
-   "checked": "2026-12-18T22:38:11+03:00"
+   "checked": "2026-12-19T02:28:37+03:00"
   },
   {
    "id": "ilangov",
@@ -387,7 +387,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "checked": "2026-12-18T22:38:57+03:00"
+   "checked": "2026-12-19T02:29:23+03:00"
   },
   {
    "id": "kariyerkapisi",
@@ -396,7 +396,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-18T22:39:03+03:00"
+   "checked": "2026-12-19T02:29:30+03:00"
   },
   {
    "id": "iskur_memur",
@@ -405,7 +405,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-18T22:39:08+03:00"
+   "checked": "2026-12-19T02:29:38+03:00"
   },
   {
    "id": "iskur_isci",
@@ -414,17 +414,17 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-18T22:39:13+03:00"
+   "checked": "2026-12-19T02:29:45+03:00"
   },
   {
    "id": "resmigazete",
    "name": "Resmî Gazete",
-   "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-18",
+   "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-19",
    "ok": true,
-   "count": 2,
-   "error": "",
-   "checked": "2026-12-18T22:39:20+03:00"
+   "count": 0,
+   "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
+   "checked": "2026-12-19T02:29:53+03:00"
   }
  ],
- "updated": "2026-12-18T22:39:22+03:00"
+ "updated": "2026-12-19T02:29:56+03:00"
 }
