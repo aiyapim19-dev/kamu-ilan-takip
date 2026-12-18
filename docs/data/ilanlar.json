@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "id": "268ecf128a2ef684",
+   "source": "ilangov",
+   "kurum": "KAHRAMANMARAŞ AÇIK CEZA İNFAZ KURUMU",
+   "baslik": "KAHRAMANMARAŞ AÇIK CEZA İNFAZ KURUMU İŞYURDU MÜDÜRLÜĞÜ Ambalaj malzemeleri alınacaktır",
+   "url": "https://www.ilan.gov.tr/ilan/2328497/ihale-duyurulari-mal-alim-ihaleleri-ambalaj-malzemeleri-alinacaktir",
+   "first_seen": "2026-12-18T10:58:54+03:00"
+  },
+  {
    "id": "038f385c95b763fd",
    "source": "resmigazete",
    "kurum": "",
@@ -360,8 +368,8 @@
    "url": "https://kamuilan.sbb.gov.tr/",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "checked": "2026-12-18T05:00:37+03:00"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='kamuilan.sbb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='kamuilan.sbb.g",
+   "checked": "2026-12-18T10:56:51+03:00"
   },
   {
    "id": "yerel",
@@ -370,7 +378,7 @@
    "ok": false,
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyo",
-   "checked": "2026-12-18T05:00:40+03:00"
+   "checked": "2026-12-18T10:57:37+03:00"
   },
   {
    "id": "ilangov",
@@ -379,7 +387,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "checked": "2026-12-18T05:01:26+03:00"
+   "checked": "2026-12-18T10:58:22+03:00"
   },
   {
    "id": "kariyerkapisi",
@@ -388,7 +396,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-18T05:01:31+03:00"
+   "checked": "2026-12-18T10:58:30+03:00"
   },
   {
    "id": "iskur_memur",
@@ -397,7 +405,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-18T05:01:36+03:00"
+   "checked": "2026-12-18T10:58:36+03:00"
   },
   {
    "id": "iskur_isci",
@@ -406,7 +414,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-18T05:01:41+03:00"
+   "checked": "2026-12-18T10:58:44+03:00"
   },
   {
    "id": "resmigazete",
@@ -415,8 +423,8 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "checked": "2026-12-18T05:01:48+03:00"
+   "checked": "2026-12-18T10:58:52+03:00"
   }
  ],
- "updated": "2026-12-18T05:01:51+03:00"
+ "updated": "2026-12-18T10:58:54+03:00"
 }
