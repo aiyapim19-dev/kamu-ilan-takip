@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "id": "ed0e4633bc1686d6",
+   "source": "resmigazete",
+   "kurum": "–– Kahramanmaraş Sütçü İmam Üniversitesi",
+   "baslik": "–– Kahramanmaraş Sütçü İmam Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261220-2.htm",
+   "first_seen": "2026-12-20T01:54:30+03:00"
+  },
+  {
    "id": "268ecf128a2ef684",
    "source": "ilangov",
    "kurum": "KAHRAMANMARAŞ AÇIK CEZA İNFAZ KURUMU",
@@ -344,15 +352,6 @@
    "baslik": "HAVAALANI İŞLETME VE HAVACILIK ENDÜSTRİLERİ A.Ş. İş yeri hekimi hizmeti alınacak",
    "url": "https://www.ilan.gov.tr/ilan/2276014/ihale-duyurulari-hizmet-alim-ihaleleri-is-yeri-hekimi-hizmeti-alinacak",
    "first_seen": "2026-11-05T11:24:48+03:00"
-  },
-  {
-   "id": "797a8a3d46e189a7",
-   "source": "ilangov",
-   "kurum": "",
-   "baslik": "MERSİN İLİ DAMIZLIK KOYUN-KEÇİ YETİŞTİRİCİLERİ BİRLİĞİ Proje Teknik Elemanı Alınacak",
-   "url": "https://www.ilan.gov.tr/ilan/2270609/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-proje teknik-elemani-alinacak",
-   "first_seen": "2026-11-04T23:39:52+03:00",
-   "seed": true
   }
  ],
  "seeded": [
@@ -369,7 +368,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "checked": "2026-12-19T22:39:21+03:00"
+   "checked": "2026-12-20T01:53:10+03:00"
   },
   {
    "id": "yerel",
@@ -378,7 +377,7 @@
    "ok": false,
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyo",
-   "checked": "2026-12-19T22:39:22+03:00"
+   "checked": "2026-12-20T01:53:12+03:00"
   },
   {
    "id": "ilangov",
@@ -387,7 +386,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "checked": "2026-12-19T22:40:07+03:00"
+   "checked": "2026-12-20T01:53:59+03:00"
   },
   {
    "id": "kariyerkapisi",
@@ -396,7 +395,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-19T22:40:12+03:00"
+   "checked": "2026-12-20T01:54:05+03:00"
   },
   {
    "id": "iskur_memur",
@@ -405,7 +404,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-19T22:40:17+03:00"
+   "checked": "2026-12-20T01:54:11+03:00"
   },
   {
    "id": "iskur_isci",
@@ -414,17 +413,17 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-19T22:40:22+03:00"
+   "checked": "2026-12-20T01:54:20+03:00"
   },
   {
    "id": "resmigazete",
    "name": "Resmî Gazete",
-   "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-19",
+   "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-20",
    "ok": true,
-   "count": 0,
-   "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-19T22:40:28+03:00"
+   "count": 1,
+   "error": "",
+   "checked": "2026-12-20T01:54:28+03:00"
   }
  ],
- "updated": "2026-12-19T22:40:30+03:00"
+ "updated": "2026-12-20T01:54:30+03:00"
 }
