@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "id": "cb3dd4abb1939282",
+   "source": "ilangov",
+   "kurum": "GESTAŞ DENİZ ULAŞIM TURİZM TİCARET A.Ş GENEL MÜDÜRLÜĞÜ",
+   "baslik": "GESTAŞ DENİZ ULAŞIM TURİZM TİCARET A.Ş GENEL MÜDÜRLÜĞÜ Tekne Makine Sigortası hizmeti alımı yapılacaktır",
+   "url": "https://www.ilan.gov.tr/ilan/2329745/ihale-duyurulari-hizmet-alim-ihaleleri-tekne-makine-sigortasi-hizmeti-alimi-yapilacaktir",
+   "first_seen": "2026-12-21T15:49:13+03:00"
+  },
+  {
    "id": "0c9c3513de316326",
    "source": "resmigazete",
    "kurum": "–– Ağrı İbrahim Çeçen Üniversitesi",
@@ -359,7 +367,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "checked": "2026-12-21T07:56:34+03:00"
+   "checked": "2026-12-21T15:47:59+03:00"
   },
   {
    "id": "yerel",
@@ -368,16 +376,16 @@
    "ok": false,
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyo",
-   "checked": "2026-12-21T07:56:36+03:00"
+   "checked": "2026-12-21T15:48:01+03:00"
   },
   {
    "id": "ilangov",
    "name": "ilan.gov.tr",
    "url": "https://www.ilan.gov.tr/",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": "",
-   "checked": "2026-12-21T07:57:22+03:00"
+   "checked": "2026-12-21T15:48:47+03:00"
   },
   {
    "id": "kariyerkapisi",
@@ -386,7 +394,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-21T07:57:28+03:00"
+   "checked": "2026-12-21T15:48:52+03:00"
   },
   {
    "id": "iskur_memur",
@@ -395,7 +403,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-21T07:57:34+03:00"
+   "checked": "2026-12-21T15:48:57+03:00"
   },
   {
    "id": "iskur_isci",
@@ -404,7 +412,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-21T07:57:40+03:00"
+   "checked": "2026-12-21T15:49:03+03:00"
   },
   {
    "id": "resmigazete",
@@ -413,8 +421,8 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "checked": "2026-12-21T07:57:47+03:00"
+   "checked": "2026-12-21T15:49:11+03:00"
   }
  ],
- "updated": "2026-12-21T07:57:49+03:00"
+ "updated": "2026-12-21T15:49:13+03:00"
 }
