@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "id": "32b728aa0a6a32fd",
+   "source": "resmigazete",
+   "kurum": "",
+   "baslik": "–– Yükseköğretim Kurulu Üyeliklerine, Prof. Dr. Naci GÜNDOĞAN, Prof. Dr. Burhaneddin SANDIKÇI, Prof. Dr. Erol ARCAKLIOĞLU, Prof. Dr. Arif BİLGİN’in Seçilmesine Dair Karar (Karar: 2026/435)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-13.pdf",
+   "first_seen": "2026-12-23T02:46:16+03:00"
+  },
+  {
    "id": "aca45836ebfdf1ac",
    "source": "ilangov",
    "kurum": "İSKENDERUN AÇIK CEZA İNFAZ KURUMU",
@@ -383,7 +391,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "checked": "2026-12-22T22:00:18+03:00"
+   "checked": "2026-12-23T02:45:01+03:00"
   },
   {
    "id": "yerel",
@@ -392,7 +400,7 @@
    "ok": false,
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyo",
-   "checked": "2026-12-22T22:00:22+03:00"
+   "checked": "2026-12-23T02:45:04+03:00"
   },
   {
    "id": "ilangov",
@@ -401,7 +409,7 @@
    "ok": true,
    "count": 4,
    "error": "",
-   "checked": "2026-12-22T22:01:08+03:00"
+   "checked": "2026-12-23T02:45:51+03:00"
   },
   {
    "id": "kariyerkapisi",
@@ -410,7 +418,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-22T22:01:16+03:00"
+   "checked": "2026-12-23T02:45:59+03:00"
   },
   {
    "id": "iskur_memur",
@@ -419,7 +427,7 @@
    "ok": false,
    "count": 0,
    "error": "Ana sayfada ilgili bağlantı bulunamadı",
-   "checked": "2026-12-22T22:01:24+03:00"
+   "checked": "2026-12-23T02:46:06+03:00"
   },
   {
    "id": "iskur_isci",
@@ -428,17 +436,17 @@
    "ok": false,
    "count": 0,
    "error": "Ana sayfada ilgili bağlantı bulunamadı",
-   "checked": "2026-12-22T22:01:29+03:00"
+   "checked": "2026-12-23T02:46:10+03:00"
   },
   {
    "id": "resmigazete",
    "name": "Resmî Gazete",
-   "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-22",
+   "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-23",
    "ok": true,
    "count": 1,
    "error": "",
-   "checked": "2026-12-22T22:01:32+03:00"
+   "checked": "2026-12-23T02:46:12+03:00"
   }
  ],
- "updated": "2026-12-22T22:01:35+03:00"
+ "updated": "2026-12-23T02:46:16+03:00"
 }
