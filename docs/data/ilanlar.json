@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "id": "9cf2a622f8e23a8b",
+   "source": "resmigazete",
+   "kurum": "",
+   "baslik": "–– Engelli Bireylere Yönelik Sınav Uygulamalarında ve Engelli Kontenjanında Aranacak Sağlık Şartlarına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-2.htm",
+   "first_seen": "2026-12-22T06:12:09+03:00"
+  },
+  {
    "id": "cb3dd4abb1939282",
    "source": "ilangov",
    "kurum": "GESTAŞ DENİZ ULAŞIM TURİZM TİCARET A.Ş GENEL MÜDÜRLÜĞÜ",
@@ -359,7 +367,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "checked": "2026-12-22T00:36:09+03:00"
+   "checked": "2026-12-22T06:11:03+03:00"
   },
   {
    "id": "yerel",
@@ -368,7 +376,7 @@
    "ok": false,
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyo",
-   "checked": "2026-12-22T00:36:11+03:00"
+   "checked": "2026-12-22T06:11:05+03:00"
   },
   {
    "id": "ilangov",
@@ -377,7 +385,7 @@
    "ok": true,
    "count": 4,
    "error": "",
-   "checked": "2026-12-22T00:36:56+03:00"
+   "checked": "2026-12-22T06:11:51+03:00"
   },
   {
    "id": "kariyerkapisi",
@@ -386,16 +394,16 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-22T00:37:04+03:00"
+   "checked": "2026-12-22T06:11:56+03:00"
   },
   {
    "id": "iskur_memur",
    "name": "İŞKUR – Kamu Memur",
-   "url": "https://www.iskur.gov.tr/baglantilar/kamu-memur-alim-ilanlari/",
+   "url": "https://www.iskur.gov.tr/",
    "ok": false,
    "count": 0,
-   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-   "checked": "2026-12-22T00:37:11+03:00"
+   "error": "Ana sayfada ilgili bağlantı bulunamadı",
+   "checked": "2026-12-22T06:12:02+03:00"
   },
   {
    "id": "iskur_isci",
@@ -404,17 +412,17 @@
    "ok": false,
    "count": 0,
    "error": "Ana sayfada ilgili bağlantı bulunamadı",
-   "checked": "2026-12-22T00:37:12+03:00"
+   "checked": "2026-12-22T06:12:05+03:00"
   },
   {
    "id": "resmigazete",
    "name": "Resmî Gazete",
    "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-22",
-   "ok": false,
-   "count": 0,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.resmigazete.gov.tr', port=443): Read timed out. (read timeout=30)",
-   "checked": "2026-12-22T00:37:27+03:00"
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "checked": "2026-12-22T06:12:07+03:00"
   }
  ],
- "updated": "2026-12-22T00:38:14+03:00"
+ "updated": "2026-12-22T06:12:09+03:00"
 }
