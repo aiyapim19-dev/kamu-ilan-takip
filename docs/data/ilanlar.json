@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "id": "aca45836ebfdf1ac",
+   "source": "ilangov",
+   "kurum": "İSKENDERUN AÇIK CEZA İNFAZ KURUMU",
+   "baslik": "İSKENDERUN AÇIK CEZA İNFAZ KURUMU İŞYURDU MÜDÜRLÜĞÜ Gıda ürünleri satın alınacaktır",
+   "url": "https://www.ilan.gov.tr/ilan/2333072/ihale-duyurulari-mal-alim-ihaleleri-gida-urunleri-satin-alinacaktir",
+   "first_seen": "2026-12-22T22:01:35+03:00"
+  },
+  {
    "id": "eaf1d0f5a8b9c6e0",
    "source": "ilangov",
    "kurum": "TRABZON İL SAĞLIK MÜDÜRLÜĞÜ",
@@ -375,7 +383,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "checked": "2026-12-22T14:14:45+03:00"
+   "checked": "2026-12-22T22:00:18+03:00"
   },
   {
    "id": "yerel",
@@ -384,7 +392,7 @@
    "ok": false,
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyo",
-   "checked": "2026-12-22T14:14:47+03:00"
+   "checked": "2026-12-22T22:00:22+03:00"
   },
   {
    "id": "ilangov",
@@ -393,7 +401,7 @@
    "ok": true,
    "count": 4,
    "error": "",
-   "checked": "2026-12-22T14:15:33+03:00"
+   "checked": "2026-12-22T22:01:08+03:00"
   },
   {
    "id": "kariyerkapisi",
@@ -402,7 +410,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-22T14:15:38+03:00"
+   "checked": "2026-12-22T22:01:16+03:00"
   },
   {
    "id": "iskur_memur",
@@ -411,7 +419,7 @@
    "ok": false,
    "count": 0,
    "error": "Ana sayfada ilgili bağlantı bulunamadı",
-   "checked": "2026-12-22T14:15:45+03:00"
+   "checked": "2026-12-22T22:01:24+03:00"
   },
   {
    "id": "iskur_isci",
@@ -420,7 +428,7 @@
    "ok": false,
    "count": 0,
    "error": "Ana sayfada ilgili bağlantı bulunamadı",
-   "checked": "2026-12-22T14:15:56+03:00"
+   "checked": "2026-12-22T22:01:29+03:00"
   },
   {
    "id": "resmigazete",
@@ -429,8 +437,8 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "checked": "2026-12-22T14:16:06+03:00"
+   "checked": "2026-12-22T22:01:32+03:00"
   }
  ],
- "updated": "2026-12-22T14:16:08+03:00"
+ "updated": "2026-12-22T22:01:35+03:00"
 }
