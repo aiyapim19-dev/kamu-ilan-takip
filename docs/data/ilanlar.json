@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "id": "fefdb80421594c58",
+   "source": "ilangov",
+   "kurum": "ADANA DR. EKREM TOK RUH SAĞLIĞI HASTANESİ",
+   "baslik": "ADANA DR. EKREM TOK RUH SAĞLIĞI HASTANESİ Temizlik malzemesi alınacaktır",
+   "url": "https://www.ilan.gov.tr/ilan/2329499/ihale-duyurulari-mal-alim-ihaleleri-temizlik-malzemesi-alinacaktir",
+   "first_seen": "2026-12-24T16:37:39+03:00"
+  },
+  {
+   "id": "e8a156c4c5a65f01",
+   "source": "ilangov",
+   "kurum": "ÇANAKKALE BELEDİYE BAŞKANLIĞI",
+   "baslik": "ÇANAKKALE BELEDİYE BAŞKANLIĞI Alüminyum Malzemesi (43 Kalem) Alımı yapılacaktır",
+   "url": "https://www.ilan.gov.tr/ilan/2332734/ihale-duyurulari-mal-alim-ihaleleri-aluminyum-malzemesi-43-kalem-alimi-yapilacaktir",
+   "first_seen": "2026-12-24T16:37:39+03:00"
+  },
+  {
    "id": "51ade640bdc2fee7",
    "source": "resmigazete",
    "kurum": "",
@@ -414,8 +430,8 @@
    "url": "https://kamuilan.sbb.gov.tr/",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "checked": "2026-12-24T08:53:23+03:00"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='kamuilan.sbb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='kamuilan.sbb.g",
+   "checked": "2026-12-24T16:35:43+03:00"
   },
   {
    "id": "yerel",
@@ -424,16 +440,16 @@
    "ok": false,
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyo",
-   "checked": "2026-12-24T08:53:26+03:00"
+   "checked": "2026-12-24T16:36:29+03:00"
   },
   {
    "id": "ilangov",
    "name": "ilan.gov.tr",
    "url": "https://www.ilan.gov.tr/",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": "",
-   "checked": "2026-12-24T08:54:13+03:00"
+   "checked": "2026-12-24T16:37:15+03:00"
   },
   {
    "id": "kariyerkapisi",
@@ -442,7 +458,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-24T08:54:20+03:00"
+   "checked": "2026-12-24T16:37:21+03:00"
   },
   {
    "id": "iskur_memur",
@@ -451,7 +467,7 @@
    "ok": false,
    "count": 0,
    "error": "Ana sayfada ilgili bağlantı bulunamadı",
-   "checked": "2026-12-24T08:54:27+03:00"
+   "checked": "2026-12-24T16:37:30+03:00"
   },
   {
    "id": "iskur_isci",
@@ -460,7 +476,7 @@
    "ok": false,
    "count": 0,
    "error": "Ana sayfada ilgili bağlantı bulunamadı",
-   "checked": "2026-12-24T08:54:31+03:00"
+   "checked": "2026-12-24T16:37:34+03:00"
   },
   {
    "id": "resmigazete",
@@ -469,8 +485,8 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "checked": "2026-12-24T08:54:34+03:00"
+   "checked": "2026-12-24T16:37:36+03:00"
   }
  ],
- "updated": "2026-12-24T08:54:38+03:00"
+ "updated": "2026-12-24T16:37:39+03:00"
 }
