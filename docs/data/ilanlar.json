@@ -447,7 +447,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "checked": "2026-12-26T02:49:45+03:00"
+   "checked": "2026-12-26T08:25:31+03:00"
   },
   {
    "id": "yerel",
@@ -456,7 +456,7 @@
    "ok": false,
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyo",
-   "checked": "2026-12-26T02:49:47+03:00"
+   "checked": "2026-12-26T08:25:32+03:00"
   },
   {
    "id": "ilangov",
@@ -465,7 +465,7 @@
    "ok": true,
    "count": 6,
    "error": "",
-   "checked": "2026-12-26T02:50:34+03:00"
+   "checked": "2026-12-26T08:26:18+03:00"
   },
   {
    "id": "kariyerkapisi",
@@ -474,7 +474,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-26T02:50:40+03:00"
+   "checked": "2026-12-26T08:26:25+03:00"
   },
   {
    "id": "iskur_memur",
@@ -483,7 +483,7 @@
    "ok": false,
    "count": 0,
    "error": "Ana sayfada ilgili bağlantı bulunamadı",
-   "checked": "2026-12-26T02:50:48+03:00"
+   "checked": "2026-12-26T08:26:31+03:00"
   },
   {
    "id": "iskur_isci",
@@ -492,7 +492,7 @@
    "ok": false,
    "count": 0,
    "error": "Ana sayfada ilgili bağlantı bulunamadı",
-   "checked": "2026-12-26T02:50:53+03:00"
+   "checked": "2026-12-26T08:26:34+03:00"
   },
   {
    "id": "resmigazete",
@@ -501,8 +501,8 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "checked": "2026-12-26T02:50:56+03:00"
+   "checked": "2026-12-26T08:26:36+03:00"
   }
  ],
- "updated": "2026-12-26T02:50:59+03:00"
+ "updated": "2026-12-26T08:26:39+03:00"
 }
