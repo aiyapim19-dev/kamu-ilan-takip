@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "id": "649c5909941ae5fa",
+   "source": "ilangov",
+   "kurum": "SİNOP İL EMNİYET MÜDÜRLÜĞÜ",
+   "baslik": "SİNOP İL EMNİYET MÜDÜRLÜĞÜ Yemek hizmeti alınacaktır",
+   "url": "https://www.ilan.gov.tr/ilan/2342961/ihale-duyurulari-hizmet-alim-ihaleleri-yemek-hizmeti-alinacaktir",
+   "first_seen": "2026-12-30T18:57:07+03:00"
+  },
+  {
    "id": "4917fd82a55c12bf",
    "source": "ilangov",
    "kurum": "EYÜPSULTAN BELEDİYE BAŞKANLIĞI",
@@ -455,7 +463,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "checked": "2026-12-30T10:45:54+03:00"
+   "checked": "2026-12-30T18:55:50+03:00"
   },
   {
    "id": "yerel",
@@ -464,7 +472,7 @@
    "ok": false,
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyo",
-   "checked": "2026-12-30T10:45:56+03:00"
+   "checked": "2026-12-30T18:55:53+03:00"
   },
   {
    "id": "ilangov",
@@ -473,7 +481,7 @@
    "ok": true,
    "count": 4,
    "error": "",
-   "checked": "2026-12-30T10:46:41+03:00"
+   "checked": "2026-12-30T18:56:38+03:00"
   },
   {
    "id": "kariyerkapisi",
@@ -482,7 +490,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-30T10:46:47+03:00"
+   "checked": "2026-12-30T18:56:44+03:00"
   },
   {
    "id": "iskur_memur",
@@ -491,7 +499,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-30T10:46:55+03:00"
+   "checked": "2026-12-30T18:56:50+03:00"
   },
   {
    "id": "iskur_isci",
@@ -500,7 +508,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-30T10:47:02+03:00"
+   "checked": "2026-12-30T18:56:56+03:00"
   },
   {
    "id": "resmigazete",
@@ -509,8 +517,8 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-30T10:47:11+03:00"
+   "checked": "2026-12-30T18:57:04+03:00"
   }
  ],
- "updated": "2026-12-30T10:47:14+03:00"
+ "updated": "2026-12-30T18:57:07+03:00"
 }
