@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "id": "763730318b1505e3",
+   "source": "ilangov",
+   "kurum": "DÜZCE BELEDİYE BAŞKANLIĞI",
+   "baslik": "DÜZCE BELEDİYE BAŞKANLIĞI Giyim ve giyim eşyası alınacak",
+   "url": "https://www.ilan.gov.tr/ilan/2342090/ihale-duyurulari-mal-alim-ihaleleri-giyim-ve-giyim-esyasi-alinacak",
+   "first_seen": "2026-12-31T21:34:49+03:00"
+  },
+  {
    "id": "4604e78e2d00c563",
    "source": "resmigazete",
    "kurum": "",
@@ -415,14 +423,6 @@
    "baslik": "–– Adli Tıp Kurumu Personeli Görevde Yükselme ve Unvan Değişikliği Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261117-1.htm",
    "first_seen": "2026-11-17T00:46:50+03:00"
-  },
-  {
-   "id": "aedad36f6e1c7b03",
-   "source": "ilangov",
-   "kurum": "T.C. KÜLTÜR VE TURİZM BAKANLIĞI",
-   "baslik": "T.C. KÜLTÜR VE TURİZM BAKANLIĞI BİLGİ TEKNOLOJİLERİ GENEL MÜDÜRLÜĞÜ Sahne sistemleri hizmeti alınacak",
-   "url": "https://www.ilan.gov.tr/ilan/2289879/ihale-duyurulari-hizmet-alim-ihaleleri-sahne-sistemleri-hizmeti-alinacak",
-   "first_seen": "2026-11-16T13:38:37+03:00"
   }
  ],
  "seeded": [
@@ -439,7 +439,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "checked": "2026-12-31T13:28:11+03:00"
+   "checked": "2026-12-31T21:33:33+03:00"
   },
   {
    "id": "yerel",
@@ -448,16 +448,16 @@
    "ok": false,
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyo",
-   "checked": "2026-12-31T13:28:15+03:00"
+   "checked": "2026-12-31T21:33:35+03:00"
   },
   {
    "id": "ilangov",
    "name": "ilan.gov.tr",
    "url": "https://www.ilan.gov.tr/",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": "",
-   "checked": "2026-12-31T13:29:01+03:00"
+   "checked": "2026-12-31T21:34:21+03:00"
   },
   {
    "id": "kariyerkapisi",
@@ -466,7 +466,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-31T13:29:08+03:00"
+   "checked": "2026-12-31T21:34:27+03:00"
   },
   {
    "id": "iskur_memur",
@@ -475,7 +475,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-31T13:29:15+03:00"
+   "checked": "2026-12-31T21:34:33+03:00"
   },
   {
    "id": "iskur_isci",
@@ -484,7 +484,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-31T13:29:23+03:00"
+   "checked": "2026-12-31T21:34:39+03:00"
   },
   {
    "id": "resmigazete",
@@ -493,8 +493,8 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "checked": "2026-12-31T13:29:31+03:00"
+   "checked": "2026-12-31T21:34:47+03:00"
   }
  ],
- "updated": "2026-12-31T13:29:34+03:00"
+ "updated": "2026-12-31T21:34:49+03:00"
 }
