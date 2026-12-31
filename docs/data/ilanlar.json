@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "id": "4604e78e2d00c563",
+   "source": "resmigazete",
+   "kurum": "",
+   "baslik": "–– Teknoloji Geliştirme Bölgeleri ile Ar-Ge veya Tasarım Merkezlerinde Çalışan Personelin Gelir Vergisi Stopajı Teşvikine Konu Edilmek Üzere Söz Konusu Bölge ve Merkezler Dışında Geçirebilecekleri Süreler Hakkında Karar (Karar Sayısı: 12189)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-7.pdf",
+   "first_seen": "2026-12-31T05:23:11+03:00"
+  },
+  {
    "id": "649c5909941ae5fa",
    "source": "ilangov",
    "kurum": "SİNOP İL EMNİYET MÜDÜRLÜĞÜ",
@@ -439,7 +447,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "checked": "2026-12-31T00:57:01+03:00"
+   "checked": "2026-12-31T05:21:51+03:00"
   },
   {
    "id": "yerel",
@@ -448,16 +456,16 @@
    "ok": false,
    "count": 0,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyo",
-   "checked": "2026-12-31T00:57:03+03:00"
+   "checked": "2026-12-31T05:21:53+03:00"
   },
   {
    "id": "ilangov",
    "name": "ilan.gov.tr",
    "url": "https://www.ilan.gov.tr/",
    "ok": true,
-   "count": 4,
+   "count": 2,
    "error": "",
-   "checked": "2026-12-31T00:57:49+03:00"
+   "checked": "2026-12-31T05:22:38+03:00"
   },
   {
    "id": "kariyerkapisi",
@@ -466,7 +474,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-31T00:57:56+03:00"
+   "checked": "2026-12-31T05:22:46+03:00"
   },
   {
    "id": "iskur_memur",
@@ -475,7 +483,7 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-31T00:58:02+03:00"
+   "checked": "2026-12-31T05:22:53+03:00"
   },
   {
    "id": "iskur_isci",
@@ -484,17 +492,17 @@
    "ok": true,
    "count": 0,
    "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-31T00:58:10+03:00"
+   "checked": "2026-12-31T05:23:01+03:00"
   },
   {
    "id": "resmigazete",
    "name": "Resmî Gazete",
    "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-31",
    "ok": true,
-   "count": 0,
-   "error": "Sayfa açıldı ama ilan bulunamadı (sayfa yapısı farklı olabilir)",
-   "checked": "2026-12-31T00:58:19+03:00"
+   "count": 1,
+   "error": "",
+   "checked": "2026-12-31T05:23:09+03:00"
   }
  ],
- "updated": "2026-12-31T00:58:21+03:00"
+ "updated": "2026-12-31T05:23:11+03:00"
 }
